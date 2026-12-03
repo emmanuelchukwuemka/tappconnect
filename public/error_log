@@ -1,0 +1,11 @@
+[09-Oct-2026 12:10:57 UTC] PHP Warning:  copy(/home/tapconne/tapconnect-laravel/public/build): Failed to open stream: No such file or directory in /home/tapconne/tapconnect-laravel/public/deploy-sync-build.php on line 31
+[09-Oct-2026 12:11:31 UTC] PHP Warning:  scandir(/home/tapconne/tapconnect-laravel/public/build): Failed to open directory: No such file or directory in /home/tapconne/tapconnect-laravel/public/debug-sync.php on line 11
+[09-Oct-2026 12:11:31 UTC] PHP Warning:  scandir(): (errno 2): No such file or directory in /home/tapconne/tapconnect-laravel/public/debug-sync.php on line 11
+[09-Oct-2026 12:11:31 UTC] PHP Fatal error:  Uncaught TypeError: array_diff(): Argument #1 ($array) must be of type array, bool given in /home/tapconne/tapconnect-laravel/public/debug-sync.php:11
+Stack trace:
+#0 /home/tapconne/tapconnect-laravel/public/debug-sync.php(11): array_diff(false, Array)
+#1 {main}
+  thrown in /home/tapconne/tapconnect-laravel/public/debug-sync.php on line 11
+[09-Oct-2026 12:31:32 UTC] PHP Warning:  copy(/home/tapconne/tapconnect-laravel/public/build): Failed to open stream: No such file or directory in /home/tapconne/tapconnect-laravel/public/deploy-build-v2.php on line 56
+[09-Oct-2026 12:33:40 UTC] PHP Warning:  copy(/home/tapconne/tapconnect-laravel/public/build): Failed to open stream: No such file or directory in /home/tapconne/tapconnect-laravel/public/emergency-fix2.php on line 29
+[13-Oct-2026 21:36:19 UTC] PHP Warning:  Undefined property: stdClass::$Unseen in /home/tapconne/tapconnect-laravel/public/check-mailbox.php on line 48
